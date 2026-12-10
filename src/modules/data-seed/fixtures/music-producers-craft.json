@@ -1,13 +1,13 @@
 {
   "key": "music-producers-craft-v1",
   "target": {
-    "disciplineTitle": "Quest and Imps",
+    "disciplineTitle": "Quests and Imps",
     "projectTitle": "MUSIC — The Producer's Craft",
     "createProjectIfMissing": true,
     "rejectExistingProjectTasks": true
   },
   "discipline": {
-    "title": "Quest and Imps",
+    "title": "Quests and Imps",
     "description": "Existing discipline for long-term quests and creative projects."
   },
   "project": {

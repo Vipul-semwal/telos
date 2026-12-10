@@ -25,7 +25,7 @@ beforeAll(async () => {
   });
   await db.insert(disciplines).values({
     userId: USER_ID,
-    title: "Quest and Imps",
+    title: "Quests and Imps",
     description: "Existing creative discipline.",
   });
 });

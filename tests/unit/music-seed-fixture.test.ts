@@ -12,7 +12,7 @@ describe("music producers craft seed fixture", () => {
       "MUSIC — The Producer's Craft",
     );
     expect(MUSIC_PRODUCERS_CRAFT_SEED.target).toEqual({
-      disciplineTitle: "Quest and Imps",
+      disciplineTitle: "Quests and Imps",
       projectTitle: "MUSIC — The Producer's Craft",
       createProjectIfMissing: true,
       rejectExistingProjectTasks: true,
