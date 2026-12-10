@@ -3,7 +3,7 @@ import type { DatabaseExecutor } from "@/infrastructure/database";
 import { tasks, taskHistory } from "./schema";
 import { projects } from "../projects/schema";
 import { timeSessions } from "../time-tracking/schema";
-import { eq, and, isNull, inArray, ilike, or, sql, desc, asc } from "drizzle-orm";
+import { eq, and, isNull, inArray, ilike, or, sql, desc, asc, count } from "drizzle-orm";
 import { NotFoundError, ValidationError } from "@/shared/errors/domain-error";
 import type {
   CreateTaskInput,
@@ -22,6 +22,18 @@ export interface ListTasksFilter {
 }
 
 export class TasksService {
+  static async countByProject(
+    userId: string,
+    projectId: string,
+    executor: DatabaseExecutor = db,
+  ) {
+    const [result] = await executor
+      .select({ count: count() })
+      .from(tasks)
+      .where(and(eq(tasks.userId, userId), eq(tasks.projectId, projectId)));
+    return Number(result?.count ?? 0);
+  }
+
   /**
    * Create a task or subtask.
    * Invariants:

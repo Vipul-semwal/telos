@@ -39,6 +39,8 @@ export interface CurriculumSeed {
   target?: {
     disciplineTitle: string;
     projectTitle: string;
+    createProjectIfMissing?: boolean;
+    rejectExistingProjectTasks?: boolean;
   };
   discipline: {
     title: string;
@@ -48,6 +50,16 @@ export interface CurriculumSeed {
     title: string;
     description: string;
     desiredOutcome: string;
+  };
+  routine?: {
+    title: string;
+    startDate: string;
+    variants: {
+      weekday: number;
+      title: string;
+      plannedDurationSeconds: number;
+      instructions?: string;
+    }[];
   };
   tasks: SeedTask[];
 }
@@ -62,4 +74,6 @@ export interface SeedResult {
   subtaskCount?: number;
   noteCount?: number;
   cardCount?: number;
+  routineId?: string;
+  routineVariantCount?: number;
 }

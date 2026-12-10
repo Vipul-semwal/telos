@@ -1,0 +1,640 @@
+{
+  "key": "music-producers-craft-v1",
+  "target": {
+    "disciplineTitle": "Quest and Imps",
+    "projectTitle": "MUSIC — The Producer's Craft",
+    "createProjectIfMissing": true,
+    "rejectExistingProjectTasks": true
+  },
+  "discipline": {
+    "title": "Quest and Imps",
+    "description": "Existing discipline for long-term quests and creative projects."
+  },
+  "project": {
+    "title": "MUSIC — The Producer's Craft",
+    "description": "A structured musicianship and music-production development project focused on practical theory, rhythm, composition, sound design, FL Studio workflow, arrangement and mixing. The learner already understands basic FL Studio workflow and has created unfinished beats, so introductory software instruction is minimized and foundational weaknesses are identified through a placement diagnostic.",
+    "desiredOutcome": "I can take an original rhythmic or harmonic idea from a blank FL Studio project, develop it into a coherent 2–3 minute arrangement, make intentional drum, harmony, melody, bass and sound-design choices, balance the mix against references, export clean stems and a final WAV, and explain the musical and technical decisions I made."
+  },
+  "routine": {
+    "title": "MUSIC Daily Practice",
+    "startDate": "2026-12-10",
+    "variants": [
+      {
+        "weekday": 1,
+        "title": "Theory and Ear Training",
+        "plannedDurationSeconds": 3000,
+        "instructions": "Intervals, chords, scales, retrieval and listening exercises."
+      },
+      {
+        "weekday": 2,
+        "title": "Drums and Groove",
+        "plannedDurationSeconds": 3300,
+        "instructions": "Subdivisions, kick, snare, swing, velocity and microtiming."
+      },
+      {
+        "weekday": 3,
+        "title": "Melody and Harmony",
+        "plannedDurationSeconds": 3300,
+        "instructions": "Chord progressions, inversions, voice leading and melodic motifs."
+      },
+      {
+        "weekday": 4,
+        "title": "FL Studio Production",
+        "plannedDurationSeconds": 3000,
+        "instructions": "Piano Roll, automation, Mixer routing, sampling and organization."
+      },
+      {
+        "weekday": 5,
+        "title": "Sound Design and Mixing",
+        "plannedDurationSeconds": 3300,
+        "instructions": "Sound creation, EQ, compression, effects and reference comparison."
+      },
+      {
+        "weekday": 6,
+        "title": "Composition and Track Completion",
+        "plannedDurationSeconds": 3600,
+        "instructions": "Develop, arrange, finish and export a musical artifact."
+      },
+      {
+        "weekday": 7,
+        "title": "Active Listening and Review",
+        "plannedDurationSeconds": 1500,
+        "instructions": "Reference listening, transcription, flashcards, error correction and planning."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "title": "MUSIC 01: Placement and Diagnostic",
+      "description": "Establish the actual starting level across rhythm, theory, ear training, FL Studio workflow, arrangement and mixing. Use demonstrated capability to skip unnecessary introductory work. Produce a baseline report and a short diagnostic beat.",
+      "estimatedMinutes": 240,
+      "priority": "high",
+      "masteryGate": "Complete the 25-question diagnostic, score every section, save a four-bar musical example and identify the three highest-priority weaknesses.",
+      "resources": [
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/",
+        "https://www.musictheory.net/exercises"
+      ],
+      "subtasks": [
+        {
+          "title": "Test FL Studio workflow and project organization",
+          "description": "Create, save and export a four-bar project",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Test pulse, meter, subdivision and syncopation",
+          "description": "Create two contrasting drum patterns",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Test notes, intervals, scales and triads",
+          "description": "Build examples in the Piano Roll",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Test melody and ear recognition",
+          "description": "Recreate a short melodic phrase",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Test arrangement and mixing",
+          "description": "Create a 30-second arrangement and compare a reference",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Write the baseline report",
+          "description": "Record scores, errors and skipped concepts",
+          "estimatedMinutes": 15
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 02: Rhythmic Foundation and Groove",
+      "description": "Develop rhythmic fluency through pulse, meter, subdivisions, swing, syncopation, accents and microtiming. Connect theoretical rhythm concepts to practical drum programming.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Independently create three contrasting eight-bar grooves and explain the timing and accent decisions.",
+      "resources": [
+        "https://learn.ableton.com/",
+        "https://www.drumeo.com/free-drum-lessons"
+      ],
+      "subtasks": [
+        {
+          "title": "Practise pulse, tempo and 4/4 counting",
+          "description": "Count and program four-bar patterns",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise eighth-note and sixteenth-note subdivisions",
+          "description": "Create straight hat patterns",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore syncopation",
+          "description": "Move kicks and accents away from strong beats",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore swing and microtiming",
+          "description": "Compare straight and swung grooves",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise velocity and accents",
+          "description": "Create dynamic hat and percussion patterns",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Transcribe a reference groove",
+          "description": "Reproduce its rhythm in FL Studio",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Create three contrasting grooves",
+          "description": "Export three eight-bar examples",
+          "estimatedMinutes": 60
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 03: Notes, Intervals and Scales",
+      "description": "Develop pitch literacy and practical scale construction. Understand the chromatic system, octaves, semitones, intervals, major scales, natural minor scales and modes.",
+      "estimatedMinutes": 300,
+      "priority": "high",
+      "masteryGate": "Construct five major and five minor scales, identify common intervals and use a selected scale to compose a short melody.",
+      "resources": [
+        "https://viva.pressbooks.pub/openmusictheory/",
+        "https://www.musictheory.net/exercises"
+      ],
+      "subtasks": [
+        {
+          "title": "Map note names and octaves",
+          "description": "Identify notes in FL Studio Piano Roll",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Construct semitones and whole tones",
+          "description": "Build interval examples",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Construct major scales",
+          "description": "Build five major scales",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Construct natural minor scales",
+          "description": "Build five minor scales",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise interval recognition",
+          "description": "Complete written and listening exercises",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Compose scale-based melodic sketches",
+          "description": "Save three sketches",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Review pitch and interval knowledge",
+          "description": "Complete a closed-book test",
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 04: Chords and Harmonic Vocabulary",
+      "description": "Develop practical knowledge of triads, chord qualities, inversions, seventh chords, extensions and diatonic harmony. Use chords as the foundation of beat composition.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Build major, minor, diminished and seventh chords in several keys and produce five playable chord progressions.",
+      "resources": [
+        "https://viva.pressbooks.pub/openmusictheory/",
+        "https://www.musictheory.net/exercises"
+      ],
+      "subtasks": [
+        {
+          "title": "Construct major and minor triads",
+          "description": "Build and audition examples",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Construct diminished and augmented triads",
+          "description": "Compare their sound",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise inversions",
+          "description": "Create three voicings for each chord",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Construct seventh chords",
+          "description": "Build major seventh, minor seventh and dominant seventh",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Understand diatonic chords",
+          "description": "Harmonize major and minor scales",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Create five chord progressions",
+          "description": "Save MIDI and audio examples",
+          "estimatedMinutes": 60
+        },
+        {
+          "title": "Practise chord-quality recognition",
+          "description": "Complete ear-training exercises",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 05: Harmonic Movement and Voice Leading",
+      "description": "Understand chord functions, tonic, predominant and dominant movement, harmonic rhythm, common progressions, voice leading, tension and resolution.",
+      "estimatedMinutes": 300,
+      "priority": "high",
+      "masteryGate": "Compose two contrasting eight-bar progressions, explain their harmonic movement and create smooth alternative voicings.",
+      "resources": [
+        "https://viva.pressbooks.pub/openmusictheory/",
+        "https://www.musictheory.net/exercises"
+      ],
+      "subtasks": [
+        {
+          "title": "Learn tonic, predominant and dominant functions",
+          "description": "Analyse common progressions",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Analyse common major-key progressions",
+          "description": "Build I–V–vi–IV and alternatives",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Analyse minor-key progressions",
+          "description": "Compose contrasting minor progressions",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise voice leading",
+          "description": "Minimize unnecessary note movement",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore harmonic rhythm",
+          "description": "Change chord durations intentionally",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Compose and analyse two progressions",
+          "description": "Export audio and write an analysis",
+          "estimatedMinutes": 75
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 06: Melody and Musical Composition",
+      "description": "Develop melodic composition through motifs, contour, phrase structure, repetition, variation, call and response, chord tones and non-chord tones.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Create three original eight-bar melodies that demonstrate motif development, rhythmic variation and harmonic awareness.",
+      "resources": [
+        "https://viva.pressbooks.pub/openmusictheory/",
+        "https://intmus.github.io/inttheory/"
+      ],
+      "subtasks": [
+        {
+          "title": "Create short melodic motifs",
+          "description": "Write five two-bar motifs",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore melodic contour",
+          "description": "Create ascending, descending and arch-shaped phrases",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Write over chord progressions",
+          "description": "Emphasize chord tones and controlled non-chord tones",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise call and response",
+          "description": "Write question-and-answer phrases",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Develop rhythmic variation",
+          "description": "Create rhythmic variations of a motif",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Compose complete eight-bar melodies",
+          "description": "Save three compositions",
+          "estimatedMinutes": 60
+        },
+        {
+          "title": "Transcribe a reference melody",
+          "description": "Recreate a short phrase by ear",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 07: Basslines and 808 Composition",
+      "description": "Connect bass movement with chord roots, harmonic function, rhythm, kick placement and low-frequency arrangement. Develop controlled 808 programming and pitch-aware basslines.",
+      "estimatedMinutes": 300,
+      "priority": "high",
+      "masteryGate": "Produce three basslines that reinforce their harmony and interact intentionally with different drum grooves.",
+      "resources": [
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/",
+        "https://viva.pressbooks.pub/openmusictheory/"
+      ],
+      "subtasks": [
+        {
+          "title": "Identify chord roots and bass notes",
+          "description": "Map roots across progressions",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Compose simple basslines",
+          "description": "Create root-based patterns",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Program 808 patterns",
+          "description": "Control pitch, note length and tuning",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise slides and sustain",
+          "description": "Create two expressive 808 variations",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Coordinate kicks and bass",
+          "description": "Test different rhythmic interactions",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Produce three bassline examples",
+          "description": "Export stems and audio",
+          "estimatedMinutes": 75
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 08: Drum Programming and Sound Selection",
+      "description": "Develop intentional drum programming and sample selection. Study kick, snare, hats, percussion, layering, tuning, transients, fills, turnarounds, pocket and basic drum processing.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Create three distinct drum sections with intentional sound selection, dynamic variation, transitions and convincing rhythmic interaction.",
+      "resources": [
+        "https://www.drumeo.com/free-drum-lessons",
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/"
+      ],
+      "subtasks": [
+        {
+          "title": "Study kick and snare interaction",
+          "description": "Program contrasting groove foundations",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Develop hi-hat and percussion patterns",
+          "description": "Create varied accents and rolls",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Study sample selection and tuning",
+          "description": "Compare multiple samples in context",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise layering and transients",
+          "description": "Create controlled layered drum sounds",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Build fills and turnarounds",
+          "description": "Create section transitions",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Learn basic drum bus processing",
+          "description": "Compare processed and unprocessed drums",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Produce three genre variations",
+          "description": "Export three eight-bar drum sections",
+          "estimatedMinutes": 60
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 09: Sound Design and FL Studio Tools",
+      "description": "Build technical fluency with FL Studio production tools, including Piano Roll editing, automation, Mixer routing, Patcher, Edison, Slicex, sampler workflows, synthesis, envelopes, filters and modulation.",
+      "estimatedMinutes": 360,
+      "priority": "high",
+      "masteryGate": "Build an organized reusable production template, create five original or modified sounds, automate parameters and export organized stems.",
+      "resources": [
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/",
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+      ],
+      "subtasks": [
+        {
+          "title": "Improve Piano Roll efficiency",
+          "description": "Practise note editing, velocity and tools",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise automation clips",
+          "description": "Automate filter, volume and effects",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Organize Mixer routing and submixes",
+          "description": "Build a routed production session",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore Patcher",
+          "description": "Build a reusable effects chain",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Explore Edison and Slicex",
+          "description": "Record, edit and slice samples",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Study envelopes, filters and LFOs",
+          "description": "Create pluck, pad and bass patches",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Create a reusable FL Studio template",
+          "description": "Organize instruments and routing",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Export and organize stems",
+          "description": "Save a clean project and stem package",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 10: Arrangement and Track Development",
+      "description": "Develop the ability to turn small musical ideas into complete tracks. Study section design, intros, hooks, verses, breakdowns, drops, transitions, energy development, variation and repetition.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Turn an eight-bar loop into a coherent 2–3-minute arrangement with distinct sections and intentional transitions.",
+      "resources": [
+        "https://learn.ableton.com/",
+        "https://viva.pressbooks.pub/openmusictheory/"
+      ],
+      "subtasks": [
+        {
+          "title": "Analyse the structure of three reference tracks",
+          "description": "Map their sections",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Design an intro",
+          "description": "Create an opening that establishes the musical identity",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Develop the main section",
+          "description": "Build the core beat arrangement",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Create a contrasting section",
+          "description": "Add or remove elements to create contrast",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Build transitions and drops",
+          "description": "Use fills, automation and variation",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Arrange a complete track",
+          "description": "Expand an eight-bar idea into 2–3 minutes",
+          "estimatedMinutes": 75
+        },
+        {
+          "title": "Critically review the arrangement",
+          "description": "Identify and correct repetitive sections",
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 11: Mixing and Audio Engineering",
+      "description": "Learn to diagnose and solve mix problems through gain staging, EQ, compression, transient control, saturation, reverb, delay, stereo imaging, mono compatibility and reference comparison.",
+      "estimatedMinutes": 330,
+      "priority": "high",
+      "masteryGate": "Deliver a balanced mix with organized stems, sensible headroom, no unintended clipping and documented decisions supported by reference comparison.",
+      "resources": [
+        "https://www.soundonsound.com/techniques",
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/"
+      ],
+      "subtasks": [
+        {
+          "title": "Practise gain staging",
+          "description": "Balance tracks before adding effects",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Learn frequency relationships",
+          "description": "Use EQ to solve masking and tonal problems",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise compression",
+          "description": "Control dynamics and compare transients",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Use saturation carefully",
+          "description": "Compare harmonic color and distortion",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Use reverb and delay",
+          "description": "Create depth and controlled space",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Practise stereo and mono checks",
+          "description": "Compare width and mono compatibility",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Mix a complete beat",
+          "description": "Export mixed audio and organized stems",
+          "estimatedMinutes": 60
+        }
+      ]
+    },
+    {
+      "title": "MUSIC 12: Final Production Portfolio",
+      "description": "Integrate rhythmic, harmonic, melodic, bass, arrangement, sound-design and mixing capabilities into a finished original production. Complete a final track and document the creative and technical decisions.",
+      "estimatedMinutes": 360,
+      "priority": "high",
+      "masteryGate": "Deliver an original 2–3-minute track, clean FL Studio project, final WAV, organized stems, reference comparison and written production analysis.",
+      "resources": [
+        "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/",
+        "https://www.soundonsound.com/techniques",
+        "https://viva.pressbooks.pub/openmusictheory/"
+      ],
+      "subtasks": [
+        {
+          "title": "Select a concept and reference track",
+          "description": "Document intended mood and musical direction",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Compose harmony and melody",
+          "description": "Create and finalize the main musical idea",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Produce drums and bass",
+          "description": "Complete the rhythm section",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Design sounds and arrange sections",
+          "description": "Develop a full musical structure",
+          "estimatedMinutes": 60
+        },
+        {
+          "title": "Mix and refine",
+          "description": "Correct identified production problems",
+          "estimatedMinutes": 60
+        },
+        {
+          "title": "Export WAV and stems",
+          "description": "Organize the final project",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Write the production analysis",
+          "description": "Explain decisions, strengths and weaknesses",
+          "estimatedMinutes": 30
+        },
+        {
+          "title": "Conduct a final critical review",
+          "description": "Identify future improvement targets",
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}

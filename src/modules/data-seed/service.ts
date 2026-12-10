@@ -5,6 +5,8 @@ import { DisciplinesService } from "../disciplines/service";
 import { ProjectsService } from "../projects/service";
 import { TasksService } from "../tasks/service";
 import { TaskYardService } from "../task-yard/service";
+import { RoutineService } from "../routines/service";
+import { createRoutineSchema } from "../routines/validation";
 import {
   createProjectSchema,
   updateProjectSchema,
@@ -80,6 +82,14 @@ function validateSeed(seed: CurriculumSeed) {
     ...seed.project,
   });
   updateProjectSchema.parse(seed.project);
+  if (seed.routine) {
+    createRoutineSchema.parse({
+      projectId: VALIDATION_PROJECT_ID,
+      title: seed.routine.title,
+      startDate: seed.routine.startDate,
+      variants: seed.routine.variants,
+    });
+  }
 
   const rootTitles = new Set<string>();
   for (const task of seed.tasks) {
@@ -186,14 +196,22 @@ export class DataSeedService {
         );
       }
 
-      const project = seed.target
+      let project = seed.target
         ? await ProjectsService.findByTitle(
             targetUser.id,
             discipline.id,
             seed.target.projectTitle,
             tx,
           )
-        : await ProjectsService.create(
+        : null;
+      const projectWasExisting = Boolean(project);
+      if (!project) {
+        if (seed.target && !seed.target.createProjectIfMissing) {
+          throw new Error(
+            `Cannot run ${seed.key}: project "${seed.target.projectTitle}" was not found under discipline "${seed.target.disciplineTitle}".`,
+          );
+        }
+        project = await ProjectsService.create(
             targetUser.id,
             {
               disciplineId: discipline.id,
@@ -202,15 +220,24 @@ export class DataSeedService {
             },
             tx,
           );
-      if (!project) {
-        throw new Error(
-          `Cannot run ${seed.key}: project "${seed.target?.projectTitle}" was not found under discipline "${seed.target?.disciplineTitle}".`,
+      }
+      if (projectWasExisting && seed.target?.rejectExistingProjectTasks) {
+        const existingTaskCount = await TasksService.countByProject(
+          targetUser.id,
+          project.id,
+          tx,
         );
+        if (existingTaskCount > 0) {
+          throw new Error(
+            `Cannot run ${seed.key}: project "${project.title}" already contains tasks. Refusing to create duplicate records.`,
+          );
+        }
       }
 
       let subtaskCount = 0;
       let noteCount = 0;
       let cardCount = 0;
+      let routineId: string | undefined;
 
       for (const task of seed.tasks) {
         const createdTask = await TasksService.create(
@@ -286,6 +313,20 @@ export class DataSeedService {
         }
       }
 
+      if (seed.routine) {
+        const routine = await RoutineService.create(
+          targetUser.id,
+          {
+            projectId: project.id,
+            title: seed.routine.title,
+            startDate: seed.routine.startDate,
+            variants: seed.routine.variants,
+          },
+          tx,
+        );
+        routineId = routine.id;
+      }
+
       await tx.insert(dataSeedRuns).values({
         userId: targetUser.id,
         seedKey: seed.key,
@@ -297,6 +338,8 @@ export class DataSeedService {
           subtaskCount,
           noteCount,
           cardCount,
+          routineId: routineId ?? null,
+          routineVariantCount: seed.routine?.variants.length ?? 0,
         },
       });
 
@@ -310,6 +353,8 @@ export class DataSeedService {
         subtaskCount,
         noteCount,
         cardCount,
+        routineId,
+        routineVariantCount: seed.routine?.variants.length ?? 0,
       };
     });
   }

@@ -8,3 +8,4 @@
 - Required environment variables in the Production scope: `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`.
 - `BETTER_AUTH_URL` must be the canonical HTTPS production URL, for example `https://telos-orcin.vercel.app`.
 - The one-time math curriculum import runs only when `SEED_MATH_ROADMAP=true`; its database completion marker prevents duplicate imports.
+- The one-time music curriculum import runs only when `SEED_MUSIC_CURRICULUM=true`; it creates the MUSIC project under `Quest and Imps` and includes its seven-day practice routine.

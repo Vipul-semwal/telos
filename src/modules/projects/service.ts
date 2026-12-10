@@ -126,8 +126,12 @@ export class ProjectsService {
   /**
    * Get a project by ID, verifying user ownership.
    */
-  static async getById(userId: string, id: string) {
-    const [found] = await db
+  static async getById(
+    userId: string,
+    id: string,
+    executor: DatabaseExecutor = db,
+  ) {
+    const [found] = await executor
       .select()
       .from(projects)
       .where(and(eq(projects.id, id), eq(projects.userId, userId)));

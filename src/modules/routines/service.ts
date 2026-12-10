@@ -1,5 +1,6 @@
 import { and, asc, count, desc, eq, inArray, sum } from "drizzle-orm";
 import { db } from "@/infrastructure/database";
+import type { DatabaseExecutor } from "@/infrastructure/database";
 import { user } from "../auth/schema";
 import { projects } from "../projects/schema";
 import { tasks } from "../tasks/schema";
@@ -41,15 +42,24 @@ function isoWeekday(date: string) {
 }
 
 export class RoutineService {
-  static async create(userId: string, input: CreateRoutineInput) {
+  static async create(
+    userId: string,
+    input: CreateRoutineInput,
+    executor?: DatabaseExecutor,
+  ) {
     const validated = createRoutineSchema.parse(input);
-    const project = await ProjectsService.getById(userId, validated.projectId);
 
-    if (project.status !== "active") {
-      throw new ValidationError("Routines can only be created under active projects.");
-    }
+    const createInExecutor = async (tx: DatabaseExecutor) => {
+      const project = await ProjectsService.getById(
+        userId,
+        validated.projectId,
+        tx,
+      );
 
-    return db.transaction(async (tx) => {
+      if (project.status !== "active") {
+        throw new ValidationError("Routines can only be created under active projects.");
+      }
+
       const [routine] = await tx
         .insert(routines)
         .values({
@@ -88,7 +98,11 @@ export class RoutineService {
       }
 
       return routine;
-    });
+    };
+
+    return executor
+      ? createInExecutor(executor)
+      : db.transaction(createInExecutor);
   }
 
   static async list(userId: string) {
