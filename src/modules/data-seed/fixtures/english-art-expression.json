@@ -1,0 +1,580 @@
+{
+  "key": "english-art-expression-v1",
+  "target": {
+    "disciplineTitle": "Spell-casting",
+    "projectTitle": "English",
+    "createProjectIfMissing": true,
+    "rejectExistingProjectTasks": true
+  },
+  "discipline": {
+    "title": "Spell-casting",
+    "description": "Existing discipline for language and expression."
+  },
+  "project": {
+    "title": "English",
+    "description": "A practical 12-week English programme focused on clear, natural and accurate expression. Starting from approximately B2 speaking ability and B1+/B2 grammar accuracy, it balances speaking, writing, grammar and vocabulary through 45 minutes of daily practice and performance-based pass checks.",
+    "desiredOutcome": "I can express complicated thoughts independently in clear, natural and accurate English: sustain structured spoken answers, write coherent explanations and arguments, use core grammar accurately in spontaneous communication, choose natural expressions, and notice and eliminate recurring errors through evidence from real tasks."
+  },
+  "routine": {
+    "title": "ENGLISH Daily Practice",
+    "startDate": "2026-12-11",
+    "variants": [
+      {
+        "weekday": 1,
+        "title": "English: Learn and Controlled Practice",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Study one or two connected targets and complete controlled exercises. Produce original sentences before checking answers."
+      },
+      {
+        "weekday": 2,
+        "title": "English: Accuracy Practice",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Practise the current target in focused sentences and use immediate correction to repair recurring errors."
+      },
+      {
+        "weekday": 3,
+        "title": "English: Writing Application",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Use the target in a short paragraph, message, explanation or practical written task."
+      },
+      {
+        "weekday": 4,
+        "title": "English: Speaking Application",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Give an unscripted 2–3 minute monologue, then assess grammar, vocabulary, structure, flow, clarity and pronunciation."
+      },
+      {
+        "weekday": 5,
+        "title": "English: Correction and Repair",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Review mistakes, explain the reasons, rewrite and retry corrected forms, and update the error log."
+      },
+      {
+        "weekday": 6,
+        "title": "English: Assessment and Independent Use",
+        "plannedDurationSeconds": 2700,
+        "instructions": "Complete a short test and a real communication task against the week’s pass check."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "title": "ENGLISH 00: Baseline and Course Operating System",
+      "description": "Establish the starting point described in the course: approximately B2 speaking ability with B1+/B2 grammar accuracy. Complete the baseline without looking up answers, set up the error and vocabulary logs, and begin the daily 45-minute study system.",
+      "estimatedMinutes": 180,
+      "priority": "high",
+      "masteryGate": "Complete the grammar, writing, speaking and reflection baseline; identify strongest and weakest areas; create the error and vocabulary logs; and set the first-week starting point from actual errors.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Grammar baseline",
+          "description": "Correct and explain the eight baseline grammar sentences without looking up answers.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing baseline",
+          "description": "Write a 150–200 word answer about one skill you genuinely want to improve and why it has been difficult.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking baseline",
+          "description": "Speak for 2–3 minutes on the same topic without a script and keep the recording if possible.",
+          "estimatedMinutes": 30
+        },
+        {
+          "title": "Reflection and logs",
+          "description": "Record what felt easiest, where you hesitated, suspected recurring mistakes, and set up the error and vocabulary logs.",
+          "estimatedMinutes": 60
+        }
+      ],
+      "taskYard": {
+        "notes": [
+          {
+            "title": "The Art of Expression — full course handbook",
+            "contentHtml": "<h2>The Art of Expression — full course handbook</h2><p>This preserves the complete supplied 12-week course for reference while the curriculum is represented as tasks and subtasks.</p><pre># English --- The Art of Expression\n\n## A practical 12-week programme\n\n**Starting point:** approximately B2 speaking ability, with grammar\naccuracy around B1+/B2.\\\n**Daily commitment:** 45 minutes.\\\n**Focus:** balanced improvement in speaking, writing, grammar and\nvocabulary.\\\n**Correction style:** correct every mistake, explain it, and make me\npractise it again.\n\n## 1. The goal\n\nBecome independently capable of expressing complicated thoughts in\nclear, natural and accurate English. This is a practical training\nprogramme, not a collection of random techniques.\n\nBy the end, you should be better able to: - Speak for several minutes\nwithout losing the structure of your thoughts. - Explain abstract,\ntechnical and everyday subjects clearly. - Write coherent paragraphs,\nmessages, explanations and arguments. - Use core grammar accurately in\nspontaneous communication. - Choose natural words and expressions\ninstead of translating directly. - Notice and gradually eliminate\nrecurring errors.\n\nProgress is measured through actual performance, not by finishing pages.\n\n## 2. Rules\n\n1.  Produce something in every session: sentences, a paragraph, a spoken\n    answer or a corrected version.\n2.  Study one main learning target per lesson.\n3.  Every correction must be reused. Rewrite it and say it aloud.\n4.  Maintain an error log and use it to choose future exercises.\n5.  Learn useful vocabulary in context, not random difficult words.\n6.  Speaking practice is uninterrupted. Finish the monologue before\n    receiving feedback.\n7.  Move forward based on performance, not the calendar. Repeat material\n    you cannot yet use independently.\n\n## 3. Daily 45-minute session\n\n  -----------------------------------------------------------------------\n  Time                    Activity                Required output\n  ----------------------- ----------------------- -----------------------\n  10 min                  Focused grammar         Learn one target;\n                                                  complete 5--10\n                                                  exercises.\n\n  10 min                  Writing                 Write one short\n                                                  paragraph, message or\n                                                  explanation.\n\n  10 min                  Speaking                Give a 2--3 minute\n                                                  unscripted answer.\n\n  10 min                  Correction and repair   Correct mistakes,\n                                                  explain them, rewrite\n                                                  and retry aloud.\n\n  5 min                   Vocabulary              Practise 3--5 useful\n                                                  expressions in original\n                                                  sentences.\n  -----------------------------------------------------------------------\n\nUse this prompt to begin:\n\n&gt; Start my English course. Give me today&#039;s 45-minute lesson. Teach one\n&gt; target, make me practise it, and don&#039;t reveal the answers before I\n&gt; attempt the exercises.\n\nAt the end:\n\n&gt; Assess today&#039;s work. Correct every mistake, explain the reason, make\n&gt; me retry the incorrect items, and update my error log.\n\n## 4. The 12-week curriculum\n\nEach week has six working sessions: learn, practise, apply in writing,\napply in speaking, repair mistakes, and assess. Day 7 is rest or\noptional light review.\n\n### Phase I --- Accuracy and sentence control\n\n**Week 1: Sentence construction** - Subject--verb agreement. - Word\norder and basic sentence structure. - Statements, questions and\nnegatives. - Do/does, is/are, has/have. - Writing: describe your\nroutine, work and a recent event. - Speaking: explain what you do and\nhow a typical day works. - **Pass check:** write 10 original sentences\nwith accurate agreement and structure.\n\n**Week 2: Tenses in real communication** - Present simple vs present\ncontinuous. - Past simple vs present perfect. - Past continuous and\nsequencing events. - Future forms: will, going to and present\ncontinuous. - Choose tense based on meaning, not memorised keywords. -\n**Pass check:** tell a clear two-minute story and explain current plans\nwithout confusing time relationships.\n\n**Week 3: Articles and determiners** - A, an, the and no article. -\nCountable and uncountable nouns. - Some, any, much, many, few, little\nand enough. - Common article patterns in everyday and professional\nEnglish. - **Pass check:** correct an article-focused paragraph and\nexplain your choices.\n\n**Week 4: Prepositions and natural combinations** - In, on and at for\ntime and place. - To, into, onto, from and through for movement. -\nVerb + preposition and adjective + preposition patterns. - Collocations\nsuch as depend on, interested in, responsible for and good at. - **Pass\ncheck:** use 15 common combinations correctly in original sentences and\na short explanation.\n\n### Phase II --- Longer, clearer expression\n\n**Week 5: Clauses and sentence variety** - Independent and dependent\nclauses. - Because, although, while, whereas, unless and since. -\nRelative clauses: who, which, that and where. - Avoid sentence fragments\nand run-on sentences. - **Pass check:** turn short statements into one\ncoherent paragraph with varied sentence structures.\n\n**Week 6: Verb patterns and conditionals** - Verb + gerund and verb +\ninfinitive. - Want to, enjoy doing, avoid doing and decide to. - Zero,\nfirst, second and third conditionals. - Would, could, should and\nmight. - **Pass check:** explain a real decision and a hypothetical\nalternative accurately.\n\n**Week 7: Precision and vocabulary** - Word families and parts of\nspeech. - Commonly confused words. - Collocations and phrasal verbs. -\nFormal, neutral and informal register. - Replace vague wording with\nprecise language; avoid forced idioms. - **Pass check:** improve a vague\nparagraph without making it unnecessarily complicated or longer.\n\n**Week 8: Paragraphs and argumentation** - Topic sentences and\nsupporting details. - Reasons, examples and qualifications. - Agreeing\nand disagreeing politely. - Comparisons, trade-offs and logical\nconnections. - Write a short opinion piece. - **Pass check:** write a\n180--250 word argument with a clear position, reasons, examples and\nconclusion.\n\n### Phase III --- Independent communication\n\n**Week 9: Spoken fluency and organisation** - Start answers directly and\norganise explanations. - Use signposting naturally. - Recover when you\nlose your train of thought. - Reduce unnecessary fillers and\nrepetition. - Speak without preparing a full script. - **Pass check:**\ngive a structured three-minute explanation.\n\n**Week 10: Professional and practical English** - Clear workplace\nmessages. - Asking for information and clarification. - Reporting\nprogress, delays and problems. - Explaining technical processes to\nnon-specialists. - Concise emails and updates; direct, polite\nprofessional tone. - **Pass check:** write a workplace update and\nexplain the same issue aloud.\n\n**Week 11: Complex ideas and natural expression** - Explain abstract\nideas in plain English. - Define, compare and evaluate concepts. -\nSupport claims with evidence and examples. - Distinguish fact, opinion\nand inference. - Paraphrase without changing meaning. - **Pass check:**\nexplain a difficult idea for 3--4 minutes, then summarise it in a\nparagraph.\n\n**Week 12: Integration and assessment** - Mixed grammar review based on\nyour error log. - Unscripted speaking assessment. - Writing\nassessment. - Vocabulary and collocation review. - Listening and\npronunciation check. - Compare with the Week 1 baseline. - **Pass\ncheck:** complete the final assessment and identify the next three\npriorities.\n\n## 5. Weekly operating rhythm\n\n  -----------------------------------------------------------------------\n  Session                 Purpose                 Work\n  ----------------------- ----------------------- -----------------------\n  Day 1                   Learn                   Understand one or two\n                                                  connected concepts; do\n                                                  controlled exercises.\n\n  Day 2                   Accuracy                Practise the same\n                                                  concept in sentences.\n\n  Day 3                   Writing                 Use the concept in a\n                                                  paragraph or practical\n                                                  written task.\n\n  Day 4                   Speaking                Use it in an unscripted\n                                                  monologue or\n                                                  conversation.\n\n  Day 5                   Repair                  Work through mistakes\n                                                  and practise corrected\n                                                  versions.\n\n  Day 6                   Assessment              Complete a short test\n                                                  and real communication\n                                                  task.\n\n  Day 7                   Rest                    No compulsory study.\n  -----------------------------------------------------------------------\n\nDo not introduce a new topic merely to keep up with the calendar. Repeat\nthe relevant sessions if the pass check is not met.\n\n## 6. Correction protocol\n\nFor every writing or speaking-transcript error, provide:\n\n1.  **Original:** quote my sentence.\n2.  **Corrected:** provide the accurate version.\n3.  **Reason:** explain the grammar or usage in plain English.\n4.  **Natural version:** if grammatically correct but unnatural, show a\n    more natural alternative.\n5.  **Retry:** ask me to rewrite or say the corrected sentence without\n    looking.\n6.  **Transfer:** give one new example to check whether I can use the\n    pattern elsewhere.\n\nDo not silently rewrite everything. Make the mistake visible.\n\nFor speaking: - Let the full monologue finish before giving feedback. -\nAssess grammar, vocabulary, sentence structure, flow, clarity and\npronunciation where relevant. - Do not treat an intelligible accent as\nan error. - Identify pronunciation issues only when they affect clarity\nor naturalness. - Give a short retry task for the most important errors.\n\n## 7. Error log\n\nUpdate this after each session.\n\n  ------------------------------------------------------------------------\n  Date        My original Correct     Why it was  My new      Status\n              sentence    version     wrong       example     \n  ----------- ----------- ----------- ----------- ----------- ------------\n                                                              New /\n                                                              Practising /\n                                                              Stable\n\n  ------------------------------------------------------------------------\n\n**New:** just identified.\\\n**Practising:** I can correct it with help but still make it\nindependently.\\\n**Stable:** I have used it correctly on at least three separate\noccasions, including one speaking or writing task.\n\nPrioritise recurring errors over isolated typos.\n\n## 8. Vocabulary log\n\n  --------------------------------------------------------------------------\n  Expression     Simple meaning Common         My sentence    Reused?\n                                combination                   \n  -------------- -------------- -------------- -------------- --------------\n                                                              Yes / No\n\n  --------------------------------------------------------------------------\n\nKeep to five or fewer new expressions per lesson unless there is a\nstrong reason. Prefer useful phrases and collocations over obscure\nsynonyms.\n\n## 9. Weekly scorecard\n\nScore each category from 1 to 5 using evidence from your work.\n\n  -----------------------------------------------------------------------\n  Skill             1                 3                 5\n  ----------------- ----------------- ----------------- -----------------\n  Grammar           Frequent errors   Mostly clear;     Consistently\n                    obscure meaning   recurring errors  accurate in the\n                                      remain            week&#039;s target\n\n  Writing           Ideas are hard to Clear overall,    Clear, organised\n                    follow            some awkwardness  and natural\n\n  Speaking          Hard to sustain   Can explain ideas Sustained,\n                    an answer         with hesitation   structured and\n                                                        clear\n\n  Vocabulary        Repetitive or     Adequate, some    Precise and\n                    inaccurate        awkward           natural for\n                                      combinations      context\n\n  Self-correction   Cannot identify   Corrects some     Notices and\n                    errors            with prompts      repairs errors\n                                                        independently\n  -----------------------------------------------------------------------\n\nAt the end of each week, record: - The strongest improvement. - The\nthree most frequent mistakes. - One thing you can now do that was\ndifficult before. - The next week&#039;s priority.\n\n## 10. Baseline assessment --- complete before Week 1\n\nDo this without looking up answers. The goal is to establish a starting\npoint, not to get a perfect score.\n\n### A. Grammar\n\nCorrect each sentence and explain the correction:\n\n1.  She work in a software company.\n2.  I am living here since two years.\n3.  He explained me the problem.\n4.  I bought new laptop yesterday.\n5.  Although I was tired, but I finished the work.\n6.  I am interested to learn English.\n7.  There is many reasons for this.\n8.  If I would have more time, I will study more.\n\n### B. Writing\n\nWrite 150--200 words answering:\n\n**What is one skill you genuinely want to become good at, and why has it\nbeen difficult to improve so far?**\n\nDo not use a translator or ask someone to correct it first.\n\n### C. Speaking\n\nSpeak for 2--3 minutes on the same topic. Do not write a script. If\npossible, record yourself and keep the recording for comparison with\nWeek 12.\n\n### D. Reflection\n\n-   Which part felt easiest?\n-   Where did you hesitate?\n-   Which mistakes do you suspect you make often?\n\n## 11. If you miss a day\n\n-   Do not double the next day&#039;s workload.\n-   Continue from the last unfinished lesson.\n-   If you miss several days, do a 10-minute retrieval review before\n    continuing.\n-   Consistency matters more than catching up.\n\n## 12. Tutor instructions --- copy into a new chat\n\n&gt; You are my practical English tutor. Follow the 12-week programme in\n&gt; this document. My daily study time is 45 minutes. My focus is balanced\n&gt; improvement in speaking, writing, grammar and vocabulary.\n&gt;\n&gt; Make every session actionable. Teach one clear target, give me\n&gt; exercises, wait for my attempt, assess it, and make me use corrected\n&gt; forms again. Do not give generic advice or random techniques in place\n&gt; of a lesson.\n&gt;\n&gt; Correct every mistake. For each one, show my original sentence, the\n&gt; corrected sentence, the reason, and a retry exercise. Distinguish\n&gt; grammatical errors from sentences that are correct but unnatural.\n&gt;\n&gt; For speaking practice, let me finish my monologue before giving\n&gt; feedback. Then assess grammar, vocabulary, sentence structure, flow,\n&gt; clarity and pronunciation where relevant.\n&gt;\n&gt; Maintain an error log and use recurring mistakes to choose future\n&gt; exercises. Test me regularly. Do not move on merely because I have\n&gt; read an explanation; check whether I can use the skill independently.\n&gt;\n&gt; Keep the work practical and progressively challenging. The goal is\n&gt; clear, natural and accurate communication in real life.\n\n## 13. First action\n\nStart with the baseline assessment in Section 10. Submit the grammar\nanswers and writing response first, then complete the speaking task.\n\nAfter the baseline, the tutor should: 1. Identify your strongest and\nweakest areas. 2. Adjust the first week&#039;s starting point to your actual\nerrors. 3. Begin Lesson 1 with a short explanation and exercises. 4.\nRecord recurring mistakes in the error log.\n\n**The rule for the entire course: learn it, use it, get corrected, use\nit again.**\n</pre>"
+          }
+        ]
+      }
+    },
+    {
+      "title": "ENGLISH Week 1: Sentence construction",
+      "description": "- Subject–verb agreement.\n- Word order and basic sentence structure.\n- Statements, questions and negatives.\n- Do/does, is/are, has/have.\n- Writing: describe your routine, work and a recent event.\n- Speaking: explain what you do and how a typical day works.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "write 10 original sentences with accurate agreement and structure.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 2: Tenses in real communication",
+      "description": "- Present simple vs present continuous.\n- Past simple vs present perfect.\n- Past continuous and sequencing events.\n- Future forms: will, going to and present continuous.\n- Choose tense based on meaning, not memorised keywords.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "tell a clear two-minute story and explain current plans without confusing time relationships.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 3: Articles and determiners",
+      "description": "- A, an, the and no article.\n- Countable and uncountable nouns.\n- Some, any, much, many, few, little and enough.\n- Common article patterns in everyday and professional English.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "correct an article-focused paragraph and explain your choices.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 4: Prepositions and natural combinations",
+      "description": "- In, on and at for time and place.\n- To, into, onto, from and through for movement.\n- Verb + preposition and adjective + preposition patterns.\n- Collocations such as depend on, interested in, responsible for and good at.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "use 15 common combinations correctly in original sentences and a short explanation.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 5: Clauses and sentence variety",
+      "description": "- Independent and dependent clauses.\n- Because, although, while, whereas, unless and since.\n- Relative clauses: who, which, that and where.\n- Avoid sentence fragments and run-on sentences.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "turn short statements into one coherent paragraph with varied sentence structures.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 6: Verb patterns and conditionals",
+      "description": "- Verb + gerund and verb + infinitive.\n- Want to, enjoy doing, avoid doing and decide to.\n- Zero, first, second and third conditionals.\n- Would, could, should and might.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "explain a real decision and a hypothetical alternative accurately.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 7: Precision and vocabulary",
+      "description": "- Word families and parts of speech.\n- Commonly confused words.\n- Collocations and phrasal verbs.\n- Formal, neutral and informal register.\n- Replace vague wording with precise language; avoid forced idioms.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "improve a vague paragraph without making it unnecessarily complicated or longer.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 8: Paragraphs and argumentation",
+      "description": "- Topic sentences and supporting details.\n- Reasons, examples and qualifications.\n- Agreeing and disagreeing politely.\n- Comparisons, trade-offs and logical connections.\n- Write a short opinion piece.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "write a 180–250 word argument with a clear position, reasons, examples and conclusion.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 9: Spoken fluency and organisation",
+      "description": "- Start answers directly and organise explanations.\n- Use signposting naturally.\n- Recover when you lose your train of thought.\n- Reduce unnecessary fillers and repetition.\n- Speak without preparing a full script.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "give a structured three-minute explanation.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 10: Professional and practical English",
+      "description": "- Clear workplace messages.\n- Asking for information and clarification.\n- Reporting progress, delays and problems.\n- Explaining technical processes to non-specialists.\n- Concise emails and updates; direct, polite professional tone.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "write a workplace update and explain the same issue aloud.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 11: Complex ideas and natural expression",
+      "description": "- Explain abstract ideas in plain English.\n- Define, compare and evaluate concepts.\n- Support claims with evidence and examples.\n- Distinguish fact, opinion and inference.\n- Paraphrase without changing meaning.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "explain a difficult idea for 3–4 minutes, then summarise it in a paragraph.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    },
+    {
+      "title": "ENGLISH Week 12: Integration and assessment",
+      "description": "- Mixed grammar review based on your error log.\n- Unscripted speaking assessment.\n- Writing assessment.\n- Vocabulary and collocation review.\n- Listening and pronunciation check.\n- Compare with the Week 1 baseline.",
+      "estimatedMinutes": 270,
+      "priority": "high",
+      "masteryGate": "complete the final assessment and identify the next three priorities.",
+      "resources": [],
+      "subtasks": [
+        {
+          "title": "Learn the target",
+          "description": "Study the week’s concepts and complete 5–10 controlled exercises.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Accuracy practice",
+          "description": "Use the target in focused sentences and correct each attempt.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Writing application",
+          "description": "Write a short paragraph, message or explanation using the week’s target.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Speaking application",
+          "description": "Give a 2–3 minute unscripted response using the target without interruption.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Correction and repair",
+          "description": "Review every mistake, explain it, rewrite it and retry it aloud.",
+          "estimatedMinutes": 45
+        },
+        {
+          "title": "Assessment and pass check",
+          "description": "Complete a short test and a real communication task against the pass check.",
+          "estimatedMinutes": 45
+        }
+      ]
+    }
+  ]
+}

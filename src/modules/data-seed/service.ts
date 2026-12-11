@@ -43,9 +43,7 @@ function taskDescription(task: SeedTask) {
     "",
     "Mastery gate:",
     task.masteryGate,
-    "",
-    "Resources:",
-    resources,
+    ...(task.resources.length > 0 ? ["", "Resources:", resources] : []),
   ].join("\n");
 }
 
@@ -56,8 +54,11 @@ function masteryNote(task: SeedTask) {
   return `
     <p><strong>Mastery gate</strong></p>
     <p>${escapeHtml(task.masteryGate)}</p>
-    <p><strong>Resources</strong></p>
-    <ul>${resources}</ul>
+    ${
+      task.resources.length > 0
+        ? `<p><strong>Resources</strong></p><ul>${resources}</ul>`
+        : ""
+    }
   `.trim();
 }
 

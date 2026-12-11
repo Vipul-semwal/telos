@@ -9,3 +9,4 @@
 - `BETTER_AUTH_URL` must be the canonical HTTPS production URL, for example `https://telos-orcin.vercel.app`.
 - The one-time math curriculum import runs only when `SEED_MATH_ROADMAP=true`; its database completion marker prevents duplicate imports.
 - The one-time music curriculum import runs only when `SEED_MUSIC_CURRICULUM=true`; it creates the MUSIC project under `Quests and Imps` and includes its seven-day practice routine.
+- The one-time English curriculum import runs only when `SEED_ENGLISH_CURRICULUM=true`; it creates the English project under `Spell-casting` and includes its six-day practice routine.

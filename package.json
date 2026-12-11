@@ -19,7 +19,8 @@
     "db:studio": "drizzle-kit studio",
     "seed:math": "tsx --env-file-if-exists=.env scripts/seed-math-roadmap.ts",
     "seed:music": "tsx --env-file-if-exists=.env scripts/seed-music-producers-craft.ts",
-    "vercel-build": "npm run db:migrate && npm run seed:math && npm run seed:music && npm run build"
+    "seed:english": "tsx --env-file-if-exists=.env scripts/seed-english-art-expression.ts",
+    "vercel-build": "npm run db:migrate && npm run seed:math && npm run seed:music && npm run seed:english && npm run build"
   },
   "dependencies": {
     "@js-temporal/polyfill": "^0.5.1",
